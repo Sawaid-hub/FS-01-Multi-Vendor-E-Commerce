@@ -81,7 +81,7 @@ To run only the disposable-service suite, set the required test environment vari
 - Orders preserve product, FX, discount, shipping, tax, payment, and vendor allocation snapshots. Price and stock are always recalculated by the server at checkout.
 - Secrets belong in environment-specific secret storage. `.env.example` contains placeholders only.
 
-See [Overview.md](Overview.md), [BRAND_GUIDE.md](BRAND_GUIDE.md), and [STOCK_PHOTO_CREDITS.md](STOCK_PHOTO_CREDITS.md) for project scope and frontend guidance.
+See [Overview.md](Overview.md), [BRAND_GUIDE.md](BRAND_GUIDE.md), and [STOCK_PHOTO_CREDITS.md](STOCK_PHOTO_CREDITS.md) for project scope and frontend guidances.
 
 ## Separate deployment
 
